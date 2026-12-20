@@ -1,0 +1,16 @@
+tensorflow
+flask
+numpy
+opencv-python
+Pillow
+matplotlib
+pandas
+scikit-learn
+PyYAML
+folium
+requests
+ipykernel
+jupyter
+nbconvert
+playwright
+
